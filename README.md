@@ -8,7 +8,7 @@ I graduated with distinction in Geomatics Engineering from the University of Cal
 
 ### Capsule Review
 
-Local capsule-endoscopy viewer and fixed-budget frame-selection experiments. At 10% review workload, mean annotation-run recall was 49.35% for score-per-bin selection and 50.62% for uniform sampling across six exams with positive runs. Annotation runs are not expert-adjudicated lesions.
+Local capsule-endoscopy viewer and fixed-budget frame-selection experiments. At a 10% selected-image budget, mean annotation-run recall was 49.35% for score-per-bin selection and 50.62% for uniform sampling across six exams with positive runs. Annotation runs are not expert-adjudicated lesions.
 
 [Code](https://github.com/Kushrishi/capsule-review-public) · [Research summary](https://github.com/Kushrishi/capsule-review-public/blob/main/docs/RESEARCH_COLLABORATION_BRIEF.md)
 
