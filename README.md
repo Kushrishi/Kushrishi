@@ -2,8 +2,6 @@
 
 I'm a GNSS Analyst at Xona and a Geomatics Engineering graduate from the University of Calgary, where I graduated with distinction. My independent work focuses on biomedical imaging: reviewing capsule-endoscopy sequences and studying spatial error in image registration.
 
-Views are my own and do not necessarily reflect those of my employer.
-
 [Website](https://kushrishi.com) · [CV](https://kushrishi.com/cv) · [LinkedIn](https://www.linkedin.com/in/kushrishi/)
 
 ## Current focus: Capsule Review
