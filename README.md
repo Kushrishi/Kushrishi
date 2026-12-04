@@ -1,10 +1,10 @@
 # Kush Rishi
 
-I'm a GNSS Analyst at Xona and a Geomatics Engineering graduate from the University of Calgary, where I graduated with distinction. My independent work focuses on biomedical imaging: reviewing capsule-endoscopy sequences and studying spatial error in image registration.
+I'm a GNSS Analyst at Xona and a Geomatics Engineering graduate from the University of Calgary, where I graduated with distinction. Outside work, I build software and run experiments in image review, model evaluation and spatial systems.
 
 [Website](https://kushrishi.com) · [CV](https://kushrishi.com/cv) · [LinkedIn](https://www.linkedin.com/in/kushrishi/)
 
-## Current focus: Capsule Review
+## Independent project: Capsule Review
 
 Local software for reviewing capsule-endoscopy image sequences. A reviewer can inspect proposed frame selections and omitted images, add notes, bookmarks and intervals, and save a portable project for handoff.
 
