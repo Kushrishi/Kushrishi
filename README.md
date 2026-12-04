@@ -14,7 +14,7 @@ Local software for reviewing capsule-endoscopy image sequences. A reviewer can i
 
 [Code](https://github.com/Kushrishi/capsule-review-public) · [Run the demo](https://github.com/Kushrishi/capsule-review-public/blob/main/docs/SUPERVISOR_DEMO.md) · [Research summary](https://github.com/Kushrishi/capsule-review-public/blob/main/docs/RESEARCH_COLLABORATION_BRIEF.md)
 
-## Image-registration study: TrueMargin
+## Image Registration Error Study (TrueMargin)
 
 A controlled study of whether disagreement between image registrations helps identify alignment error. Across 30 synthetic-deformation cases and ten anatomies, median anatomy-level Spearman correlation was 0.6841 for registration spread and 0.7203 for a forward-and-back consistency check. Spread did not outperform the simpler comparison, and some alignments agreed despite being wrong.
 
