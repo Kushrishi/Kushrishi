@@ -1,17 +1,17 @@
 # Kush Rishi
 
-I work as a GNSS Analyst at Xona Space Systems and am a Geomatics Engineering graduate of the University of Calgary. Here you can run my independent software, inspect examples and reproduce the results.
+I’m a GNSS Analyst at Xona Space Systems. I studied Geomatics Engineering at the University of Calgary. My independent projects explore how to measure alignment errors, review images and understand changes in software outputs.
 
 [Portfolio](https://kushrishi.com/) · [Academic CV](https://kushrishi.com/cv) · [LinkedIn](https://www.linkedin.com/in/kushrishi/)
 
 ## Independent research
 
-**[Capsule Review](https://kushrishi.com/research/capsule-review)** — I built a local viewer for annotating capsule-endoscopy sequences and moving a review between workspaces. At a 10% image budget, score-guided selection reached fewer annotated runs on average than uniform sampling across six positive-run exams. Clinical reader benefit remains untested. [Generated-image walkthrough](https://github.com/Kushrishi/capsule-review-public/blob/main/docs/SUPERVISOR_DEMO.md) · [Code and evaluation](https://github.com/Kushrishi/capsule-review-public)
+**[Capsule Review](https://kushrishi.com/research/capsule-review)** — I built a local viewer for annotating capsule-endoscopy sequences and moving a review between workspaces. At a 10% image budget, the score-based policy reached fewer blood-positive annotation runs on average than uniform sampling. That comparison covers six examinations with positive runs. Clinical benefit has not been studied. [Generated-image walkthrough](https://github.com/Kushrishi/capsule-review-public/blob/main/docs/SUPERVISOR_DEMO.md) · [Code and evaluation](https://github.com/Kushrishi/capsule-review-public)
 
-**[TrueMargin](https://kushrishi.com/research/truemargin)** — I tested whether agreement between image registrations predicted known spatial error. In 39 of 1,500 sampled locations, low disagreement coincided with high error. The controlled experiments cover ten anatomies. External landmark validation remains unfinished. [Methods and records](https://github.com/Kushrishi/truemargin)
+**[TrueMargin](https://kushrishi.com/research/truemargin)** — I tested whether agreement between image registrations predicted known spatial error. Among 1,500 locations sampled across ten controlled anatomies, 39 had little disagreement but high error. The external landmark study is unfinished. [Methods and records](https://github.com/Kushrishi/truemargin)
 
 ## Engineering tools
 
-**[Prediction Diff](https://github.com/Kushrishi/model-regression-forensics)** compares saved classifier outputs. Inspect the eight changed predictions behind an unchanged aggregate score in the [portable Banking77 report](https://kushrishi.com/examples/mrf/report.html).
+**[Prediction Diff](https://github.com/Kushrishi/model-regression-forensics)** compares two sets of classifier predictions case by case. The [Banking77 report](https://kushrishi.com/examples/mrf/report.html) shows eight changes in 1,969 cases. Three corrected errors, three introduced errors and two switched between incorrect labels. Overall accuracy stayed the same.
 
-**[Navigation & Replay](https://github.com/Kushrishi/autonomy-simulation-lab)** includes a [browser route planner](https://kushrishi.github.io/autonomy-simulation-lab/) and a separate [native replay case study](https://kushrishi.com/projects/autonomy-simulation-lab) with three measured timing pairs on one Linux host.
+**[Navigation & Replay](https://github.com/Kushrishi/autonomy-simulation-lab)** lets you [plan a route in the browser](https://kushrishi.github.io/autonomy-simulation-lab/) or replay a recording with a separate native tool. In [three paired trials on one Linux host](https://kushrishi.com/projects/autonomy-simulation-lab), a change to image preprocessing reduced median whole-process time by 8.97% with identical model outputs.
