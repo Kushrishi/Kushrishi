@@ -1,37 +1,17 @@
 # Kush Rishi
 
-I'm a GNSS Analyst at Xona and a Geomatics Engineering graduate from the University of Calgary, where I graduated with distinction. Outside work, I build software and run experiments in image review, model evaluation and spatial systems.
+I work as a GNSS Analyst at Xona Space Systems and am a Geomatics Engineering graduate of the University of Calgary. Here you can run my independent software, inspect examples and reproduce the results.
 
-[Website](https://kushrishi.com) · [CV](https://kushrishi.com/cv) · [LinkedIn](https://www.linkedin.com/in/kushrishi/)
+[Portfolio](https://kushrishi.com/) · [Academic CV](https://kushrishi.com/cv) · [LinkedIn](https://www.linkedin.com/in/kushrishi/)
 
-## Independent project: Capsule Review
+## Independent research
 
-Local software for reviewing capsule-endoscopy image sequences. A reviewer can inspect proposed frame selections and omitted images, add notes, bookmarks and intervals, and save a portable project for handoff.
+**[Capsule Review](https://kushrishi.com/research/capsule-review)** — I built a local viewer for annotating capsule-endoscopy sequences and moving a review between workspaces. At a 10% image budget, score-guided selection reached fewer annotated runs on average than uniform sampling across six positive-run exams. Clinical reader benefit remains untested. [Generated-image walkthrough](https://github.com/Kushrishi/capsule-review-public/blob/main/docs/SUPERVISOR_DEMO.md) · [Code and evaluation](https://github.com/Kushrishi/capsule-review-public)
 
-**Software:** active development. The next milestone is whole-examination portable workflow qualification.
+**[TrueMargin](https://kushrishi.com/research/truemargin)** — I tested whether agreement between image registrations predicted known spatial error. In 39 of 1,500 sampled locations, low disagreement coincided with high error. The controlled experiments cover ten anatomies. External landmark validation remains unfinished. [Methods and records](https://github.com/Kushrishi/truemargin)
 
-**Research:** the locked frame-selection study is complete. At a 10% selected-image budget, mean annotation-run recall was 49.35% for score-per-bin selection and 50.62% for uniform sampling across six exams with positive runs. Uniform sampling performed better at the primary budget. Annotation runs are sequences of positive dataset labels, not expert-adjudicated lesions; clinical efficacy is unproven.
+## Engineering tools
 
-[Code](https://github.com/Kushrishi/capsule-review-public) · [Run the demo](https://github.com/Kushrishi/capsule-review-public/blob/main/docs/SUPERVISOR_DEMO.md) · [Research summary](https://github.com/Kushrishi/capsule-review-public/blob/main/docs/RESEARCH_COLLABORATION_BRIEF.md)
+**[Prediction Diff](https://github.com/Kushrishi/model-regression-forensics)** compares saved classifier outputs. Inspect the eight changed predictions behind an unchanged aggregate score in the [portable Banking77 report](https://kushrishi.com/examples/mrf/report.html).
 
-## Image Registration Error Study (TrueMargin)
-
-A controlled study of whether disagreement between image registrations helps identify alignment error. Across 30 synthetic-deformation cases and ten anatomies, median anatomy-level Spearman correlation was 0.6841 for registration spread and 0.7203 for a forward-and-back consistency check. Spread did not outperform the simpler comparison, and some alignments agreed despite being wrong.
-
-The controlled studies are complete and the software is maintained. External landmark validation remains deferred while retained pilot evidence is reconciled; no external accuracy result or clinical validity is claimed.
-
-[Code](https://github.com/Kushrishi/truemargin) · [Technical report](https://github.com/Kushrishi/truemargin/blob/main/docs/technical_report.md)
-
-## Supporting engineering work
-
-### Model Regression Forensics
-
-Turn saved classifier predictions into a local HTML comparison report. Inspect changed cases and check declared release requirements. The comparison utility is in maintenance and the accompanying localization study is complete.
-
-[Open sample report](https://kushrishi.com/examples/mrf/report.html) · [Code](https://github.com/Kushrishi/model-regression-forensics) · [Run the example](https://github.com/Kushrishi/model-regression-forensics/blob/main/docs/deployment-comparison.md)
-
-### Autonomy Simulation Lab
-
-An educational browser simulator for planning and localization, with a separate C++/Python tool for replaying recordings and comparing inference outputs. Both are in maintenance. The native tool still lacks a packaged release and independent first-use validation.
-
-[Browser demo](https://kushrishi.github.io/autonomy-simulation-lab/) · [Code](https://github.com/Kushrishi/autonomy-simulation-lab)
+**[Navigation & Replay](https://github.com/Kushrishi/autonomy-simulation-lab)** includes a [browser route planner](https://kushrishi.github.io/autonomy-simulation-lab/) and a separate [native replay case study](https://kushrishi.com/projects/autonomy-simulation-lab) with three measured timing pairs on one Linux host.
