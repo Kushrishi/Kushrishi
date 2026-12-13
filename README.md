@@ -6,7 +6,7 @@ I’m a GNSS Analyst at Xona Space Systems. I studied Geomatics Engineering at t
 
 ## Independent research
 
-**[Capsule Review](https://kushrishi.com/research/capsule-review)** — I built a local viewer for annotating capsule-endoscopy sequences and moving a review between workspaces. At a 10% image budget, the score-based policy reached fewer blood-positive annotation runs on average than uniform sampling. That comparison covers six examinations with positive runs. Clinical benefit has not been studied. [Generated-image walkthrough](https://github.com/Kushrishi/capsule-review-public/blob/main/docs/SUPERVISOR_DEMO.md) · [Code and evaluation](https://github.com/Kushrishi/capsule-review-public)
+**[Capsule Review](https://kushrishi.com/research/capsule-review)** — I built a local viewer for annotating capsule-endoscopy sequences and moving a review between workspaces. At a 10% image budget across six examinations, score-based and evenly spaced selection reached 49.35% and 50.62% of blood-positive annotation runs; six exams can't tell them apart. Clinical benefit has not been studied. [Generated-image walkthrough](https://github.com/Kushrishi/capsule-review-public/blob/main/docs/SUPERVISOR_DEMO.md) · [Code and evaluation](https://github.com/Kushrishi/capsule-review-public)
 
 **[TrueMargin](https://kushrishi.com/research/truemargin)** — I tested whether agreement between image registrations predicted known spatial error. Among 1,500 locations sampled across ten controlled anatomies, 39 had little disagreement but high error. The external landmark study is unfinished. [Methods and records](https://github.com/Kushrishi/truemargin)
 
