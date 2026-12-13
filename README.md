@@ -1,6 +1,6 @@
 # Kush Rishi
 
-I’m a GNSS Analyst at Xona Space Systems. I studied Geomatics Engineering at the University of Calgary. My independent projects ask how far a measurement can be trusted, in medical images, breathing signals, positions and model outputs. I’m seeking a thesis-based MSc in biomedical engineering starting September 2027.
+I’m a GNSS Analyst at Xona Space Systems. I studied Geomatics Engineering at the University of Calgary. My independent projects ask how far a measurement can be trusted, in medical images, breathing signals, positions and model outputs.
 
 [Portfolio](https://kushrishi.com/) · [Academic CV](https://kushrishi.com/cv) · [LinkedIn](https://www.linkedin.com/in/kushrishi/)
 
