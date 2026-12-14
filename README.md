@@ -1,46 +1,34 @@
-<a href="https://kushrishi.com/"><img src="assets/banner.jpg" alt="Kush Rishi. How far can a measurement be trusted? GNSS Analyst at Xona Space Systems, Geomatics Engineering at the University of Calgary." width="100%"></a>
+<a href="https://kushrishi.com/"><img src="assets/banner.jpg" alt="Kush Rishi. Medical imaging, biomedical signals, measurement. Open research software for medical images and physiological signals, tested for how far each reading can be trusted." width="100%"></a>
 
 I build open research software for medical images and physiological signals, and test how far each measurement can be trusted. By day I work on satellite navigation as a GNSS Analyst at Xona Space Systems. I studied geomatics engineering at the University of Calgary.
 
 [Website](https://kushrishi.com/) · [CV](https://kushrishi.com/cv) · [LinkedIn](https://www.linkedin.com/in/kushrishi/) · [ORCID 0009-0005-5799-1268](https://orcid.org/0009-0005-5799-1268)
 
-## Selected work
+## Medical measurement
+
+Three open studies of medical images and physiological signals, each asking how far the result can be trusted.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Kushrishi/capsule-review-public"><img src="assets/card-capsule-review-public.jpg" alt="Capsule Review: Can a model pick which capsule-camera images a reviewer should see first?" width="100%"></a>
-<p><b><a href="https://kushrishi.com/research/capsule-review">Capsule Review</a></b> · independent research<br>
-An offline viewer for capsule endoscopy videos, plus a study of whether a model can choose a shorter set of images without missing bleeding. With room for 10% of the images, picking by model score reached 49.4% of bleeding runs and evenly spaced picks reached 50.6%. Six examinations are too few to tell the two apart.<br>
-<a href="https://github.com/Kushrishi/capsule-review-public">Code and study</a> · <a href="https://github.com/Kushrishi/capsule-review-public/blob/main/docs/SUPERVISOR_DEMO.md">Walkthrough with generated images</a></p>
-</td>
-<td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/truemargin"><img src="assets/card-truemargin.jpg" alt="TrueMargin: When several ways of aligning two scans agree, is the alignment right?" width="100%"></a>
-<p><b><a href="https://kushrishi.com/research/truemargin">TrueMargin</a></b> · independent research<br>
+<p><b><a href="https://kushrishi.com/research/truemargin">TrueMargin</a></b> · medical imaging<br>
 A study of whether disagreement between several registrations (ways of aligning two scans) shows where the alignment is wrong, tested first where the true error is known and then on real lung CT landmarks. On real lung CT scans, disagreement ranked landmark error in every case. With a published elastix setup it did no better than a simpler round-trip check (median correlation 0.61 against 0.67). With a pretrained AI registration it did better (0.66 against 0.51).<br>
 <a href="https://github.com/Kushrishi/truemargin">Code and records</a> · <a href="https://kushrishi.com/notes/how-far-to-trust-an-alignment">Interactive explainer</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/breathlens"><img src="assets/card-breathlens.jpg" alt="BreathLens: Can a fingertip pulse sensor measure breathing rate and show its work?" width="100%"></a>
-<p><b><a href="https://kushrishi.com/research/breathlens">BreathLens</a></b> · independent research<br>
+<p><b><a href="https://kushrishi.com/research/breathlens">BreathLens</a></b> · biomedical signals<br>
 Open software that estimates breathing rate from a pulse oximeter signal, shows which signal features each reading came from, and gives each reading a 90% range. On 35 surgical recordings held out until the method was fixed, the median error was 1.88 breaths per minute, with a reading in every window. On 93 more patients, the 90% range held the true rate 87.2% of the time.<br>
 <a href="https://kushrishi.com/breathe">Try it with your phone camera</a> · <a href="https://github.com/Kushrishi/breathlens/blob/main/docs/benchmark.md">Benchmark and limits</a></p>
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/Kushrishi/model-regression-forensics"><img src="assets/card-model-regression-forensics.jpg" alt="Prediction Diff: When a model update leaves accuracy unchanged, which answers changed anyway?" width="100%"></a>
-<p><b><a href="https://kushrishi.com/research/prediction-diff">Prediction Diff</a></b> · engineering tool<br>
-A tool that compares two versions of a classifier case by case, in the browser, on the command line or in CI, and finds the groups of cases that got worse. After compressing a banking-intent model, accuracy stayed at 88.07%, yet 8 of 1,969 answers changed: 3 fixed, 3 newly wrong and 2 swapped one wrong label for another.<br>
-<a href="https://kushrishi.com/examples/prediction-diff/">Try it in your browser</a> · <a href="https://kushrishi.com/examples/mrf/report.html">Example report</a></p>
-</td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Kushrishi/autonomy-simulation-lab"><img src="assets/card-autonomy-simulation-lab.jpg" alt="Navigation &amp; Replay: Can image preparation for a vision model run faster without changing a single output?" width="100%"></a>
-<p><b><a href="https://kushrishi.com/projects/navigation-replay">Navigation &amp; Replay</a></b> · engineering tool<br>
-A C++ and Python tool that replays recorded camera data through a model to check that a code change keeps every output the same, plus a browser route-planning simulator. On a public KITTI driving recording, the new code cut image preparation time by 80.1% over 40 randomized pairs of runs, and the model's outputs were bit-for-bit identical in every run.<br>
-<a href="https://github.com/Kushrishi/autonomy-simulation-lab">Code and benchmark</a> · <a href="https://kushrishi.github.io/autonomy-simulation-lab/">Route planner demo</a></p>
+<a href="https://github.com/Kushrishi/capsule-review-public"><img src="assets/card-capsule-review-public.jpg" alt="Capsule Review: Can a model pick which capsule-camera images a reviewer should see first?" width="100%"></a>
+<p><b><a href="https://kushrishi.com/research/capsule-review">Capsule Review</a></b> · medical imaging<br>
+An offline viewer for capsule endoscopy videos, plus a study of whether a model can choose a shorter set of images without missing bleeding. With room for 10% of the images, picking by model score reached 49.4% of bleeding runs and evenly spaced picks reached 50.6%. Six examinations are too few to tell the two apart.<br>
+<a href="https://github.com/Kushrishi/capsule-review-public">Code and study</a> · <a href="https://github.com/Kushrishi/capsule-review-public/blob/main/docs/SUPERVISOR_DEMO.md">Walkthrough with generated images</a></p>
 </td>
 <td width="50%" valign="top">
 <p><b>How I work</b></p>
@@ -51,6 +39,27 @@ A C++ and Python tool that replays recorded camera data through a model to check
 <li>Every public number traces back to the file that produced it (<a href="https://kushrishi.com/trust">how far to trust a number</a>).</li>
 </ul>
 <p><a href="https://kushrishi.com/">More on kushrishi.com</a></p>
+</td>
+</tr>
+</table>
+
+## Engineering tools
+
+Two tools from the same habit of checking, one for model updates and one for vision code.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/Kushrishi/model-regression-forensics"><img src="assets/card-model-regression-forensics.jpg" alt="Prediction Diff: When a model update leaves accuracy unchanged, which answers changed anyway?" width="100%"></a>
+<p><b><a href="https://kushrishi.com/research/prediction-diff">Prediction Diff</a></b> · model evaluation<br>
+A tool that compares two versions of a classifier case by case, in the browser, on the command line or in CI, and finds the groups of cases that got worse. After compressing a banking-intent model, accuracy stayed at 88.07%, yet 8 of 1,969 answers changed: 3 fixed, 3 newly wrong and 2 swapped one wrong label for another.<br>
+<a href="https://kushrishi.com/examples/prediction-diff/">Try it in your browser</a> · <a href="https://kushrishi.com/examples/mrf/report.html">Example report</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/Kushrishi/autonomy-simulation-lab"><img src="assets/card-autonomy-simulation-lab.jpg" alt="Navigation &amp; Replay: Can image preparation for a vision model run faster without changing a single output?" width="100%"></a>
+<p><b><a href="https://kushrishi.com/projects/navigation-replay">Navigation &amp; Replay</a></b> · navigation and vision<br>
+A C++ and Python tool that replays recorded camera data through a model to check that a code change keeps every output the same, plus a browser route-planning simulator. On a public KITTI driving recording, the new code cut image preparation time by 80.1% over 40 randomized pairs of runs, and the model's outputs were bit-for-bit identical in every run.<br>
+<a href="https://github.com/Kushrishi/autonomy-simulation-lab">Code and benchmark</a> · <a href="https://kushrishi.github.io/autonomy-simulation-lab/">Route planner demo</a></p>
 </td>
 </tr>
 </table>
