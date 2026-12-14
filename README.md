@@ -11,21 +11,21 @@ I’m a GNSS Analyst at Xona Space Systems. I studied Geomatics Engineering at t
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/capsule-review-public"><img src="assets/card-capsule-review-public.jpg" alt="Capsule Review: a local viewer for capsule-endoscopy sequences" width="100%"></a>
 <p><b><a href="https://kushrishi.com/research/capsule-review">Capsule Review</a></b> · independent research<br>
-A local viewer for annotating capsule-endoscopy sequences and moving a review between workspaces. At a 10% image budget across six examinations, score-based and evenly spaced selection reached 49.35% and 50.62% of blood-positive annotation runs; six exams can’t tell them apart. Clinical benefit has not been studied.<br>
+A local viewer for reviewing capsule-endoscopy images, and a pre-specified study of whether a model should choose which images to review. At a 10% image budget, model-chosen and evenly spaced images reached 49.35% and 50.62% of blood-annotated runs across six examinations; six can’t tell them apart. Clinical benefit has not been studied.<br>
 <a href="https://github.com/Kushrishi/capsule-review-public">Code and evaluation</a> · <a href="https://github.com/Kushrishi/capsule-review-public/blob/main/docs/SUPERVISOR_DEMO.md">Generated-image walkthrough</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/truemargin"><img src="assets/card-truemargin.jpg" alt="TrueMargin: does disagreement between image registrations show where a registration is wrong?" width="100%"></a>
 <p><b><a href="https://kushrishi.com/research/truemargin">TrueMargin</a></b> · independent research<br>
-Tests whether agreement between image registrations predicts known spatial error. Among 1,500 locations sampled across ten controlled anatomies, 39 had little disagreement but high error. The external landmark study is unfinished.<br>
+Tests whether disagreement between image registrations shows where an alignment is wrong. It does, moderately: on prostate MRI with known error and on 35 lung-CT cases with real landmarks (median rank correlation 0.32), but no better than a simpler consistency check, and its error radii are too wide to use yet.<br>
 <a href="https://github.com/Kushrishi/truemargin">Methods and records</a> · <a href="https://github.com/Kushrishi/truemargin/blob/main/docs/technical_report.md">Technical report</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Kushrishi/breathlens"><img src="assets/card-breathlens.jpg" alt="BreathLens Modulation Lab: trace a breathing-rate estimate back to its three channels" width="100%"></a>
-<p><b><a href="https://kushrishi.com/research/breathlens">BreathLens Modulation Lab</a></b> · independent research<br>
-An offline tool that traces a breathing-rate estimate from a raw pulse signal back to the three channels behind it, and shows when and why the estimate was withheld. On 64-second windows its hybrid estimator had median per-record errors of 0.51, 1.83 and 1.88 breaths/min on CapnoBase, BIDMC and VitalDB; only VitalDB is a clean held-out test.<br>
+<a href="https://github.com/Kushrishi/breathlens"><img src="assets/card-breathlens.jpg" alt="BreathLens: trace a breathing-rate estimate back to its three channels" width="100%"></a>
+<p><b><a href="https://kushrishi.com/research/breathlens">BreathLens</a></b> · independent research<br>
+Estimates breathing rate from a fingertip pulse signal and shows the three breathing signals behind each estimate, including when and why one was withheld. On 64-second windows its hybrid estimator had median per-record errors of 0.51, 1.83 and 1.88 breaths/min on CapnoBase, BIDMC and VitalDB; only VitalDB is a clean held-out test.<br>
 <a href="https://kushrishi.com/examples/breathlens/modulation-lab.html">Try the example</a> · <a href="https://github.com/Kushrishi/breathlens/blob/main/docs/benchmark.md">Benchmark and limits</a></p>
 </td>
 <td width="50%" valign="top">
