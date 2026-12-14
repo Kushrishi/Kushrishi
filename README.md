@@ -17,7 +17,7 @@ An offline viewer for capsule endoscopy videos, plus a study of whether a model 
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/truemargin"><img src="assets/card-truemargin.jpg" alt="TrueMargin: When several ways of aligning two scans agree, is the alignment right?" width="100%"></a>
 <p><b><a href="https://kushrishi.com/research/truemargin">TrueMargin</a></b> · independent research<br>
-A study of whether disagreement between image alignments shows where an alignment is wrong, tested first where the true error is known and then on real lung CT landmarks. Disagreement ranked the true error well in most anatomies, but no better than a simpler round-trip check. At 39 of 1,500 points the alignments agreed and were still far off.<br>
+A study of whether disagreement between image alignments shows where an alignment is wrong, tested first where the true error is known and then on real lung CT landmarks. On real lung CT scans with a stronger registration, disagreement ranked landmark error in every case (median correlation 0.61), but no better than a simpler round-trip check. With known warps, the alignments sometimes agreed and were still far off.<br>
 <a href="https://github.com/Kushrishi/truemargin">Methods and records</a> · <a href="https://github.com/Kushrishi/truemargin/blob/main/docs/technical_report.md">Technical report</a></p>
 </td>
 </tr>
