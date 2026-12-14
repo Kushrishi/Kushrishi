@@ -9,38 +9,38 @@ I’m a GNSS Analyst at Xona Space Systems. I studied Geomatics Engineering at t
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Kushrishi/capsule-review-public"><img src="assets/card-capsule-review-public.jpg" alt="Capsule Review: a local viewer for capsule-endoscopy sequences" width="100%"></a>
+<a href="https://github.com/Kushrishi/capsule-review-public"><img src="assets/card-capsule-review-public.jpg" alt="Capsule Review: Can a model pick which capsule-camera images a reviewer should see first?" width="100%"></a>
 <p><b><a href="https://kushrishi.com/research/capsule-review">Capsule Review</a></b> · independent research<br>
-A local viewer for reviewing capsule-endoscopy images, and a pre-specified study of whether a model should choose which images to review. At a 10% image budget, model-chosen and evenly spaced images reached 49.35% and 50.62% of blood-annotated runs across six examinations; six can’t tell them apart. Clinical benefit has not been studied.<br>
+An offline viewer for capsule endoscopy videos, plus a study of whether a model can choose a shorter set of images without missing bleeding. With room for 10% of the images, picking by model score reached 49% of bleeding episodes and evenly spaced picks reached 51%. Six examinations cannot separate the two.<br>
 <a href="https://github.com/Kushrishi/capsule-review-public">Code and evaluation</a> · <a href="https://github.com/Kushrishi/capsule-review-public/blob/main/docs/SUPERVISOR_DEMO.md">Generated-image walkthrough</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Kushrishi/truemargin"><img src="assets/card-truemargin.jpg" alt="TrueMargin: does disagreement between image registrations show where a registration is wrong?" width="100%"></a>
+<a href="https://github.com/Kushrishi/truemargin"><img src="assets/card-truemargin.jpg" alt="TrueMargin: When several ways of aligning two scans agree, is the alignment right?" width="100%"></a>
 <p><b><a href="https://kushrishi.com/research/truemargin">TrueMargin</a></b> · independent research<br>
-Tests whether disagreement between image registrations shows where an alignment is wrong. It does, moderately: on prostate MRI with known error and on 35 lung-CT cases with real landmarks (median rank correlation 0.32), but no better than a simpler consistency check, and its error radii are too wide to use yet.<br>
+A study of whether disagreement between image alignments shows where an alignment is wrong, tested first where the true error is known and then on real lung CT landmarks. Disagreement ranked the true error well in most anatomies, but no better than a simpler round-trip check. At 39 of 1,500 points the alignments agreed and were still far off.<br>
 <a href="https://github.com/Kushrishi/truemargin">Methods and records</a> · <a href="https://github.com/Kushrishi/truemargin/blob/main/docs/technical_report.md">Technical report</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Kushrishi/breathlens"><img src="assets/card-breathlens.jpg" alt="BreathLens: trace a breathing-rate estimate back to its three channels" width="100%"></a>
+<a href="https://github.com/Kushrishi/breathlens"><img src="assets/card-breathlens.jpg" alt="BreathLens: Breathing rate from a fingertip pulse sensor, with the reason behind each reading." width="100%"></a>
 <p><b><a href="https://kushrishi.com/research/breathlens">BreathLens</a></b> · independent research<br>
-Estimates breathing rate from a fingertip pulse signal and shows the three breathing signals behind each estimate, including when and why one was withheld. On 64-second windows its hybrid estimator had median per-record errors of 0.51, 1.83 and 1.88 breaths/min on CapnoBase, BIDMC and VitalDB; only VitalDB is a clean held-out test.<br>
+Open software that estimates breathing rate from a pulse oximeter signal and shows which of three signal features each reading came from, or why it was held back. On 35 surgical recordings it never saw during development, the median error was 1.9 breaths per minute, with a reading in every window.<br>
 <a href="https://kushrishi.com/examples/breathlens/modulation-lab.html">Try the example</a> · <a href="https://github.com/Kushrishi/breathlens/blob/main/docs/benchmark.md">Benchmark and limits</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Kushrishi/model-regression-forensics"><img src="assets/card-model-regression-forensics.jpg" alt="Prediction Diff: which test cases change when you replace one classifier with another" width="100%"></a>
-<p><b><a href="https://github.com/Kushrishi/model-regression-forensics">Prediction Diff</a></b> · engineering tool<br>
-Compares two sets of classifier predictions case by case and checks each release limit with simultaneous confidence intervals. In the Banking77 report, eight of 1,969 predictions changed while accuracy stayed the same, and none of the 77 per-intent limits could be confirmed with 7 to 37 cases each.<br>
+<a href="https://github.com/Kushrishi/model-regression-forensics"><img src="assets/card-model-regression-forensics.jpg" alt="Prediction Diff: When a model update leaves accuracy unchanged, which answers changed anyway?" width="100%"></a>
+<p><b><a href="https://kushrishi.com/research/prediction-diff">Prediction Diff</a></b> · engineering tool<br>
+A command-line tool that compares two versions of a classifier case by case and writes a report anyone can open in a browser. After compressing a banking-intent model, accuracy stayed at 88.07%, yet 8 of 1,969 answers changed: 3 fixed, 3 newly wrong and 2 swapped one wrong label for another.<br>
 <a href="https://kushrishi.com/examples/mrf/report.html">Open the example report</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Kushrishi/autonomy-simulation-lab"><img src="assets/card-autonomy-simulation-lab.jpg" alt="Navigation and Replay: browser route planning and native recording replay" width="100%"></a>
-<p><b><a href="https://github.com/Kushrishi/autonomy-simulation-lab">Navigation &amp; Replay</a></b> · engineering tool<br>
-Plan a route in the browser, or replay a recording with a separate native tool. On a 108-frame KITTI recording, 40 randomized pairs show bit-exact preprocessing changes cutting preprocessing by 80.1% (95% CI 78.8 to 80.8) and whole-process time by 13.0% (10.3 to 15.1).<br>
-<a href="https://kushrishi.github.io/autonomy-simulation-lab/">Live demo</a> · <a href="https://kushrishi.com/projects/autonomy-simulation-lab">Write-up</a></p>
+<a href="https://github.com/Kushrishi/autonomy-simulation-lab"><img src="assets/card-autonomy-simulation-lab.jpg" alt="Navigation &amp; Replay: Faster image processing for recorded driving data, checked to give identical results." width="100%"></a>
+<p><b><a href="https://kushrishi.com/projects/navigation-replay">Navigation &amp; Replay</a></b> · engineering tool<br>
+A browser route-planning simulator and a C++/Python tool that replays recorded camera data to check that a code change keeps every model output the same. On a public KITTI driving recording, the current code cut image preparation time by 80% across 40 randomised runs, with model outputs bit-for-bit identical in every run.<br>
+<a href="https://kushrishi.github.io/autonomy-simulation-lab/">Live demo</a> · <a href="https://kushrishi.com/projects/navigation-replay">Write-up</a></p>
 </td>
 <td width="50%" valign="top">
 <p><b>How I work</b></p>
