@@ -24,7 +24,7 @@ Tests whether agreement between image registrations predicts known spatial error
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/breathlens"><img src="assets/card-breathlens.jpg" alt="BreathLens Modulation Lab: trace a breathing-rate estimate back to its three channels" width="100%"></a>
-<p><b><a href="https://github.com/Kushrishi/breathlens">BreathLens Modulation Lab</a></b> · independent research<br>
+<p><b><a href="https://kushrishi.com/research/breathlens">BreathLens Modulation Lab</a></b> · independent research<br>
 An offline tool that traces a breathing-rate estimate from a raw pulse signal back to the three channels behind it, and shows when and why the estimate was withheld. On 64-second windows its hybrid estimator had median per-record errors of 0.51, 1.83 and 1.88 breaths/min on CapnoBase, BIDMC and VitalDB; only VitalDB is a clean held-out test.<br>
 <a href="https://kushrishi.com/examples/breathlens/modulation-lab.html">Try the example</a> · <a href="https://github.com/Kushrishi/breathlens/blob/main/docs/benchmark.md">Benchmark and limits</a></p>
 </td>
