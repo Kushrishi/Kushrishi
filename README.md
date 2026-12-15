@@ -46,7 +46,7 @@ An offline viewer for capsule endoscopy videos, plus a study of whether a model 
 
 ## Engineering tools
 
-Two tools from the same habit of checking, one for model updates and one for vision code.
+Two engineering tools: one checks what a model update changed, the other speeds up vision code without changing its output.
 
 <table>
 <tr>
