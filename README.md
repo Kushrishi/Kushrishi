@@ -50,16 +50,16 @@ Two tools from the same habit of checking, one for model updates and one for vis
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Kushrishi/model-regression-forensics"><img src="assets/card-model-regression-forensics.jpg" alt="Prediction Diff: When a model update leaves accuracy unchanged, which answers changed anyway?" width="100%"></a>
+<a href="https://github.com/Kushrishi/prediction-diff"><img src="assets/card-prediction-diff.jpg" alt="Prediction Diff: When a model update leaves accuracy unchanged, which answers changed anyway?" width="100%"></a>
 <p><b><a href="https://kushrishi.com/research/prediction-diff">Prediction Diff</a></b> · model evaluation<br>
 A tool that compares two versions of a classifier case by case, in the browser, on the command line or in CI, and finds the groups of cases that got worse. After compressing a banking-intent model, accuracy stayed at 88.07%, yet 8 of 1,969 answers changed: 3 fixed, 3 newly wrong and 2 swapped one wrong label for another.<br>
 <a href="https://kushrishi.com/examples/prediction-diff/">Try it in your browser</a> · <a href="https://kushrishi.com/examples/mrf/report.html">Example report</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Kushrishi/autonomy-simulation-lab"><img src="assets/card-autonomy-simulation-lab.jpg" alt="Navigation &amp; Replay: Can image preparation for a vision model run faster without changing a single output?" width="100%"></a>
+<a href="https://github.com/Kushrishi/navigation-replay"><img src="assets/card-navigation-replay.jpg" alt="Navigation &amp; Replay: Can image preparation for a vision model run faster without changing a single output?" width="100%"></a>
 <p><b><a href="https://kushrishi.com/projects/navigation-replay">Navigation &amp; Replay</a></b> · navigation and vision<br>
 A C++ and Python tool that replays recorded camera data through a model to check that a code change keeps every output the same, plus a browser route-planning simulator. On a public KITTI driving recording, the new code cut image preparation time by 80.1% over 40 randomized pairs of runs, and the model's outputs were bit-for-bit identical in every run.<br>
-<a href="https://github.com/Kushrishi/autonomy-simulation-lab">Code and benchmark</a> · <a href="https://kushrishi.github.io/autonomy-simulation-lab/">Route planner demo</a></p>
+<a href="https://github.com/Kushrishi/navigation-replay">Code and benchmark</a> · <a href="https://kushrishi.github.io/navigation-replay/">Route planner demo</a></p>
 </td>
 </tr>
 </table>
