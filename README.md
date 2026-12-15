@@ -19,7 +19,7 @@ A study of whether disagreement between several registrations (ways of aligning 
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/breathlens"><img src="assets/card-breathlens.jpg" alt="BreathLens: Can a fingertip pulse sensor measure breathing rate and show its work?" width="100%"></a>
 <p><b><a href="https://kushrishi.com/research/breathlens">BreathLens</a></b> · biomedical signals<br>
-Open software that estimates breathing rate from a pulse oximeter signal, shows which signal features each reading came from, and gives each reading a 90% range. Its 90% range held the true rate 87.2% and 88.7% of the time in two held-out tests on ventilated patients, but only 73.3% for 292 patients breathing on their own, which failed the pre-set 85% target. The neural network was more accurate than the classical estimate in every group.<br>
+Open software that estimates breathing rate from a pulse oximeter signal, shows which signal features each reading came from, and gives each reading a 90% range. Its 90% range held the true rate 87.2% and 88.7% of the time in two held-out tests on ventilated patients, but only 73.3% for 292 patients breathing on their own, which failed the pre-set 85% target. A range rebuilt around the neural network then held 87.6% for 67 adults at rest in a fresh open dataset, at under half the width.<br>
 <a href="https://kushrishi.com/breathe">Try it with your phone camera</a> · <a href="https://github.com/Kushrishi/breathlens/blob/main/docs/benchmark.md">Benchmark and limits</a></p>
 </td>
 </tr>
