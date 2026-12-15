@@ -53,13 +53,13 @@ Two tools from the same habit of checking, one for model updates and one for vis
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/prediction-diff"><img src="assets/card-prediction-diff.jpg" alt="Prediction Diff: When a model update leaves accuracy unchanged, which answers changed anyway?" width="100%"></a>
 <p><b><a href="https://kushrishi.com/research/prediction-diff">Prediction Diff</a></b> · model evaluation<br>
-A tool that compares two versions of a classifier case by case, in the browser, on the command line or in CI, and finds the groups of cases that got worse. After compressing a banking-intent model, accuracy stayed at 88.07%, yet 8 of 1,969 answers changed: 3 fixed, 3 newly wrong and 2 swapped one wrong label for another.<br>
+A tool that compares two versions of a classifier case by case, in the browser, on the command line or in CI, and finds the groups of cases that got worse. When a skin-lesion classifier was retrained on twice the data, melanoma accuracy stayed at 48.8%, yet 27 of 123 melanoma answers changed. Ruling out a 5-point drop would take more test melanomas than the whole dataset holds.<br>
 <a href="https://kushrishi.com/examples/prediction-diff/">Try it in your browser</a> · <a href="https://kushrishi.com/examples/mrf/report.html">Example report</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/navigation-replay"><img src="assets/card-navigation-replay.jpg" alt="Navigation &amp; Replay: Can image preparation for a vision model run faster without changing a single output?" width="100%"></a>
 <p><b><a href="https://kushrishi.com/projects/navigation-replay">Navigation &amp; Replay</a></b> · navigation and vision<br>
-A C++ and Python tool that replays recorded camera data through a model to check that a code change keeps every output the same, plus a browser route-planning simulator. On a public KITTI driving recording, the new code cut image preparation time by 80.1% over 40 randomized pairs of runs, and the model's outputs were bit-for-bit identical in every run.<br>
+A C++ and Python tool that replays recorded camera data through a model to check that a code change keeps every output the same, plus a browser route-planning simulator. The new code cut image preparation time by 80.1% on a public driving recording and by 58.2% on 300 skin-lesion images, over 40 randomized pairs of runs each, and the model outputs were bit-for-bit identical in every run.<br>
 <a href="https://github.com/Kushrishi/navigation-replay">Code and benchmark</a> · <a href="https://kushrishi.github.io/navigation-replay/">Route planner demo</a></p>
 </td>
 </tr>
