@@ -53,7 +53,7 @@ Two tools from the same habit of checking, one for model updates and one for vis
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/prediction-diff"><img src="assets/card-prediction-diff.jpg" alt="Prediction Diff: When a model update leaves accuracy unchanged, which answers changed anyway?" width="100%"></a>
 <p><b><a href="https://kushrishi.com/research/prediction-diff">Prediction Diff</a></b> · model evaluation<br>
-A tool that compares two versions of a classifier case by case, in the browser, on the command line or in CI, and finds the groups of cases that got worse. When a skin-lesion classifier was retrained on twice the data, melanoma accuracy stayed at 48.8%, yet 27 of 123 melanoma answers changed. Ruling out a 5-point drop would take more test melanomas than the whole dataset holds.<br>
+A tool that compares two versions of a classifier case by case, in the browser, on the command line or in CI, and finds the groups of cases that got worse. When a skin-lesion classifier was retrained on twice the data, melanoma accuracy stayed at 48.8%, yet 27 of 123 melanoma answers changed. On 966 melanomas from other hospitals the update passed its check, but both versions found only about 1 in 8.<br>
 <a href="https://kushrishi.com/examples/prediction-diff/">Try it in your browser</a> · <a href="https://kushrishi.com/examples/mrf/report.html">Example report</a></p>
 </td>
 <td width="50%" valign="top">
