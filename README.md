@@ -28,7 +28,7 @@ Open software that estimates breathing rate from a pulse oximeter signal, shows 
 <a href="https://github.com/Kushrishi/capsule-review-public"><img src="assets/card-capsule-review-public.jpg" alt="Capsule Review: Can a model pick which capsule-camera images a reviewer should see first?" width="100%"></a>
 <p><b><a href="https://kushrishi.com/research/capsule-review">Capsule Review</a></b> · medical imaging<br>
 An offline viewer for capsule endoscopy videos, plus a study of whether a model can choose a shorter set of images without missing bleeding. With room for 10% of the images, picking by model score reached 49.4% of bleeding runs and evenly spaced picks reached 50.6%. Six examinations are too few to tell the two apart.<br>
-<a href="https://github.com/Kushrishi/capsule-review-public">Code and study</a> · <a href="https://github.com/Kushrishi/capsule-review-public/blob/main/docs/SUPERVISOR_DEMO.md">Walkthrough with generated images</a></p>
+<a href="https://github.com/Kushrishi/capsule-review-public">Code and study</a> · <a href="https://github.com/Kushrishi/capsule-review-public/blob/main/docs/USER_GUIDE.md">User guide with generated images</a></p>
 </td>
 <td width="50%" valign="top">
 <p><b>How I work</b></p>
