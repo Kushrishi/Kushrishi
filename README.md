@@ -19,7 +19,7 @@ A study of whether disagreement between several registrations (ways of aligning 
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/breathlens"><img src="assets/card-breathlens.jpg" alt="BreathLens: Can a fingertip pulse sensor measure breathing rate and show its work?" width="100%"></a>
 <p><b><a href="https://kushrishi.com/research/breathlens">BreathLens</a></b> · biomedical signals<br>
-Open software that estimates breathing rate from a pulse oximeter signal, shows which signal features each reading came from, and gives each reading a 90% range. Its 90% range held the true rate 87.2% and 88.7% of the time in two held-out tests on ventilated patients, but only 73.3% for 292 patients breathing on their own, which failed the pre-set 85% target. A range rebuilt around the neural network then held 87.6% for 67 adults at rest in a fresh open dataset, at under half the width.<br>
+Open software that estimates breathing rate from a pulse oximeter signal, shows which signal features each reading came from, and gives each reading a 90% range. Its 90% range held the true rate 87.2% and 88.7% of the time in two held-out tests on ventilated patients, but only 73.3% for 292 patients breathing on their own, which failed the pre-set 85% target. A range rebuilt around the neural network then held 87.6% for 67 adults at rest in a fresh open dataset, at under half the width of the earlier range.<br>
 <a href="https://kushrishi.com/breathe">Try it with your phone camera</a> · <a href="https://github.com/Kushrishi/breathlens/blob/main/docs/benchmark.md">Benchmark and limits</a></p>
 </td>
 </tr>
@@ -27,7 +27,7 @@ Open software that estimates breathing rate from a pulse oximeter signal, shows 
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/capsule-review-public"><img src="assets/card-capsule-review-public.jpg" alt="Capsule Review: Can a model pick which capsule-camera images a reviewer should see first?" width="100%"></a>
 <p><b><a href="https://kushrishi.com/research/capsule-review">Capsule Review</a></b> · medical imaging<br>
-An offline viewer for capsule endoscopy videos, plus a study of whether a model can choose a shorter set of images without missing bleeding. With room for 10% of the images, picking by model score reached 49.4% of bleeding runs and evenly spaced picks reached 50.6%. Six examinations are too few to tell the two apart.<br>
+An offline viewer for capsule endoscopy videos, plus a study of whether a model can choose a shorter set of images without missing bleeding. With room for 10% of the images, model picks reached 49.4% of bleeding runs against 50.6% for even spacing. In a second locked test with a new detector they reached 77.2% against 67.3%, but p = 0.0625 missed the pre-set p < 0.05, so model picks are not shown to be better.<br>
 <a href="https://github.com/Kushrishi/capsule-review-public">Code and study</a> · <a href="https://github.com/Kushrishi/capsule-review-public/blob/main/docs/USER_GUIDE.md">User guide with generated images</a></p>
 </td>
 <td width="50%" valign="top">
