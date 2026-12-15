@@ -13,13 +13,13 @@ Three open studies of medical images and physiological signals, each asking how 
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/truemargin"><img src="assets/card-truemargin.jpg" alt="TrueMargin: When several ways of aligning two scans agree, is the alignment right?" width="100%"></a>
 <p><b><a href="https://kushrishi.com/research/truemargin">TrueMargin</a></b> · medical imaging<br>
-A study of whether disagreement between several registrations (ways of aligning two scans) shows where the alignment is wrong, tested first where the true error is known and then on real lung CT landmarks. On real lung CT scans, disagreement ranked landmark error in every case. With a published elastix setup it did no better than a simpler round-trip check (median correlation 0.61 against 0.67). With a pretrained AI registration it did better (0.66 against 0.51).<br>
+A study of whether disagreement between several registrations (ways of aligning two scans) shows where the alignment is wrong, tested first where the true error is known and then on real lung CT landmarks. On real lung CT scans with a published elastix setup, disagreement ranked landmark error in all 29 cases, but no better than a simpler round-trip check (median correlation 0.61 against 0.67). With uniGradICON, a pretrained deep-learning registration, it did better (0.66 against 0.51).<br>
 <a href="https://github.com/Kushrishi/truemargin">Code and records</a> · <a href="https://kushrishi.com/notes/how-far-to-trust-an-alignment">Interactive explainer</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/breathlens"><img src="assets/card-breathlens.jpg" alt="BreathLens: Can a fingertip pulse sensor measure breathing rate and show its work?" width="100%"></a>
 <p><b><a href="https://kushrishi.com/research/breathlens">BreathLens</a></b> · biomedical signals<br>
-Open software that estimates breathing rate from a pulse oximeter signal, shows which signal features each reading came from, and gives each reading a 90% range. On 35 surgical recordings held out until the method was fixed, the median error was 1.88 breaths per minute, with a reading in every window. On 93 more patients, the 90% range held the true rate 87.2% of the time.<br>
+Open software that estimates breathing rate from a pulse oximeter signal, shows which signal features each reading came from, and gives each reading a 90% range. On 35 surgical recordings held out until the method was fixed, the median error was 1.88 breaths per minute, with a reading in every window. On 93 more patients, mostly on ventilators, the 90% range held the true rate 87.2% of the time. On 292 patients breathing on their own it held only 73.3%, so the range is not yet reliable for them.<br>
 <a href="https://kushrishi.com/breathe">Try it with your phone camera</a> · <a href="https://github.com/Kushrishi/breathlens/blob/main/docs/benchmark.md">Benchmark and limits</a></p>
 </td>
 </tr>
@@ -36,6 +36,7 @@ An offline viewer for capsule endoscopy videos, plus a study of whether a model 
 <li>I write down the question and the comparison before I see the results, and mark anything decided afterwards as post hoc.</li>
 <li>I report the number as measured, including results that are unclear or go against the idea.</li>
 <li>Each project ships something you can run: a viewer, a report or a browser demo.</li>
+<li>I use AI coding assistants to help write and fix code, improve the documentation and suggest ideas; the commit history shows where, I decide which changes are kept, and I am responsible for every result.</li>
 <li>Every public number traces back to the file that produced it (<a href="https://kushrishi.com/trust">how far to trust a number</a>).</li>
 </ul>
 <p><a href="https://kushrishi.com/">More on kushrishi.com</a></p>
