@@ -53,7 +53,7 @@ Two engineering tools: one checks what a model update changed, the other speeds 
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/prediction-diff"><img src="assets/card-prediction-diff.jpg" alt="Prediction Diff: When a model update leaves accuracy unchanged, which answers changed anyway?" width="100%"></a>
 <p><b><a href="https://kushrishi.com/research/prediction-diff">Prediction Diff</a></b> · model evaluation<br>
-A tool that compares two versions of a classifier case by case, in the browser, on the command line or in CI, and finds the groups of cases that got worse. When a skin-lesion classifier was retrained on twice the data, melanoma accuracy stayed at 48.8%, yet 27 of 123 melanoma answers changed. On 966 melanomas from other hospitals the update passed its check, but both versions found only about 1 in 8.<br>
+A tool that compares two versions of a classifier case by case, in the browser, on the command line or in CI, and finds the groups of cases that got worse. When Google updated Gemini 1.5 Flash, its accuracy on 1,000 medical exam questions moved by 1.2 points, yet 226 answers changed and 88 right answers became wrong. On 1,089 other medical questions it lost 8.5 points, while six reruns with no update changed none of 6,000 answers.<br>
 <a href="https://kushrishi.com/examples/prediction-diff/">Try it in your browser</a> · <a href="https://kushrishi.com/examples/mrf/report.html">Example report</a></p>
 </td>
 <td width="50%" valign="top">
