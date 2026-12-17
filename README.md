@@ -15,7 +15,7 @@ On 29 lung CT pairs, disagreement between alignments ranked landmark error in ev
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/breathlens"><img src="assets/card-breathlens.jpg" alt="BreathLens: Can a fingertip pulse sensor measure breathing rate and show its work?" width="100%"></a>
 <p><b><a href="https://kushrishi.com/research/breathlens">BreathLens</a></b><br>
-In a fresh test on 67 resting adults, its 90% range held the true rate 87.6% of the time at under half the earlier width.<br>
+Its newer 90% range held the true rate 87.6% of the time for 67 resting adults, but only 79.8% for 194 ICU patients.<br>
 <a href="https://kushrishi.com/breathe">Try it with your phone camera</a></p>
 </td>
 </tr>
@@ -23,7 +23,7 @@ In a fresh test on 67 resting adults, its 90% range held the true rate 87.6% of 
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/capsule-review-public"><img src="assets/card-capsule-review-public.jpg" alt="Capsule Review: Can a model pick which capsule-camera images a reviewer should see first?" width="100%"></a>
 <p><b><a href="https://kushrishi.com/research/capsule-review">Capsule Review</a></b><br>
-Trained only on exams from Germany, its gut-position model placed 97.7% of images correctly at two US hospitals.<br>
+Trained only on German exams, its gut-position model placed 97.7% of images correctly at two US hospitals; its warning caught 27 of 35 large misses.<br>
 <a href="https://github.com/Kushrishi/capsule-review-public/blob/main/docs/USER_GUIDE.md">User guide</a></p>
 </td>
 <td width="50%" valign="top">
