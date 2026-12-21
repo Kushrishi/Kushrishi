@@ -17,7 +17,7 @@ I build open research software for medical images and physiological signals, and
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Kushrishi/capsule-review-public"><img src="assets/card-capsule-review-public.jpg" alt="Capsule Review: Can a model locate a capsule in the gut and warn when it is badly wrong?" width="100%"></a>
+<a href="https://github.com/Kushrishi/capsule-review-public"><img src="assets/card-capsule-review-public.jpg" alt="Capsule Review: Can a model locate a capsule in the gut and warn when it's badly wrong?" width="100%"></a>
 <p><b><a href="https://kushrishi.com/research/capsule-review">Capsule Review</a></b> · <a href="https://github.com/Kushrishi/capsule-review-public/blob/main/docs/USER_GUIDE.md">User guide</a></p>
 </td>
 <td width="50%" valign="top">
