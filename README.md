@@ -27,8 +27,8 @@ I build open research software for medical images and physiological signals, and
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Kushrishi/navigation-replay"><img src="assets/card-navigation-replay.jpg" alt="Navigation &amp; Replay: Can image preparation for a vision model run faster without changing a single output?" width="100%"></a>
-<p><b><a href="https://kushrishi.com/projects/navigation-replay">Navigation &amp; Replay</a></b> · <a href="https://kushrishi.github.io/navigation-replay/">Route planner demo</a></p>
+<a href="https://github.com/Kushrishi/frameparity"><img src="assets/card-frameparity.jpg" alt="FrameParity: Can image preparation for a vision model run faster without changing a single output?" width="100%"></a>
+<p><b><a href="https://kushrishi.com/projects/frameparity">FrameParity</a></b> (formerly Navigation &amp; Replay) · <a href="https://kushrishi.github.io/frameparity/">Route planner demo</a></p>
 </td>
 <td width="50%" valign="top"></td>
 </tr>
