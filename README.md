@@ -8,7 +8,7 @@ I build open research software for medical images and physiological signals, and
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/truemargin"><img src="assets/card-truemargin.jpg" alt="TrueMargin: When several ways of aligning two scans agree, is the alignment right?" width="100%"></a>
-<p><b><a href="https://kushrishi.com/research/truemargin">TrueMargin</a></b> · <a href="https://kushrishi.com/notes/how-far-to-trust-an-alignment">Interactive explainer</a></p>
+<p><b><a href="https://kushrishi.com/research/truemargin">TrueMargin</a></b> · <a href="https://kushrishi.com/notes/how-far-to-trust-an-alignment">Interactive explainer</a><br><sub>CT: Lung-DIR-QA case 24, a TCGA-LUSC scan from The Cancer Imaging Archive, CC BY 3.0</sub></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/breathlens"><img src="assets/card-breathlens.jpg" alt="BreathLens: Can a fingertip pulse sensor measure breathing rate and show its work?" width="100%"></a>
