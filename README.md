@@ -1,4 +1,4 @@
-<a href="https://kushrishi.com/"><img src="assets/banner.jpg" alt="Kush Rishi. Medical imaging, biomedical signals, measurement. Open research software for medical images and physiological signals, tested for how far each reading can be trusted. Beside it, 20 seconds of a real fingertip pulse signal from PhysioNet with the slow breathing shift drawn in orange." width="100%"></a>
+<a href="https://kushrishi.com/"><img src="assets/banner.jpg" alt="Kush Rishi. Medical imaging, biomedical signals, measurement. Open medical imaging and signal software, tested for how far each reading can be trusted. Beside it, 20 seconds of a real fingertip pulse signal from PhysioNet with the slow breathing shift drawn in orange." width="100%"></a>
 
 I build open research software for medical images and physiological signals, and test how far each measurement can be trusted. Independent projects, separate from my job as a GNSS Analyst at Xona Space Systems.
 
