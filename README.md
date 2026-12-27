@@ -18,7 +18,7 @@ I build AI and software for medical images and body signals, and test how to kno
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/capsulecompass"><img src="assets/card-capsulecompass.jpg" alt="A drawing of a capsule camera: a white pill with a lens and small lights at one end." width="100%"></a>
-<p><b><a href="https://kushrishi.com/research/capsulecompass">CapsuleCompass</a></b> · <a href="https://github.com/Kushrishi/capsulecompass/blob/main/docs/USER_GUIDE.md">User guide</a><br>Finds where a swallowed camera is in the gut, and warns about most of its large mistakes.</p>
+<p><b><a href="https://kushrishi.com/research/capsulecompass">CapsuleCompass</a></b> · <a href="https://github.com/Kushrishi/capsulecompass/blob/main/docs/USER_GUIDE.md">User guide</a><br>Finds where a swallowed camera is in the gut. It warns about most large mistakes, but most warnings are false.</p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/prediction-diff"><img src="assets/card-prediction-diff.jpg" alt="An answer sheet seen at an angle. Most marks are black; a few are orange, where the updated model gave a different answer." width="100%"></a>
