@@ -12,7 +12,7 @@ I build AI and software for medical images and body signals, and test how to kno
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/breathlens"><img src="assets/card-breathlens.jpg" alt="A drawing of a fingertip pulse sensor: a white clip with a cable." width="100%"></a>
-<p><b><a href="https://kushrishi.com/research/breathlens">BreathLens</a></b> · <a href="https://kushrishi.com/breathe">Try it with your phone camera</a><br>Software that reads breathing rate from a fingertip sensor. Its range is not reliable enough to use yet.</p>
+<p><b><a href="https://kushrishi.com/research/breathlens">BreathLens</a></b> · <a href="https://kushrishi.com/breathe">Try it with your phone camera</a><br>Reads breathing rate from a fingertip sensor. It is not reliable enough to use yet.</p>
 </td>
 </tr>
 <tr>
@@ -28,7 +28,7 @@ I build AI and software for medical images and body signals, and test how to kno
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/frameparity"><img src="assets/card-frameparity.jpg" alt="A drawing of a camera lens with an orange ring." width="100%"></a>
-<p><b><a href="https://kushrishi.com/projects/frameparity">FrameParity</a></b><br>Checks that faster camera code gives the same answer.</p>
+<p><b><a href="https://kushrishi.com/projects/frameparity">FrameParity</a></b><br>Speeding up camera code can quietly change what an AI model sees. FrameParity checks that it hasn’t.</p>
 </td>
 <td width="50%" valign="top"></td>
 </tr>
