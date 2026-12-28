@@ -8,17 +8,17 @@ I build AI and software for medical images and vital signs, and test how to know
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/truemargin"><img src="assets/card-truemargin.jpg" alt="A slice of a real lung scan, with one area in orange where nine alignments of the scan disagreed most." width="100%"></a>
-<p><b><a href="https://kushrishi.com/research/truemargin">TrueMargin</a></b><br>Shows where two scans may be lined up wrong, but misses some errors.<br><sub>CT: Lung-DIR-QA case 24 (TCGA-LUSC), CC BY 3.0</sub></p>
+<p><b><a href="https://kushrishi.com/research/truemargin">TrueMargin</a></b><br>Helps show where software may have misaligned two scans.<br><sub>CT: Lung-DIR-QA case 24 (TCGA-LUSC), CC BY 3.0</sub></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/breathlens"><img src="assets/card-breathlens.jpg" alt="A drawing of a fingertip pulse sensor: a white clip with a cable." width="100%"></a>
-<p><b><a href="https://kushrishi.com/research/breathlens">BreathLens</a></b><br>Estimates breathing rate from a fingertip sensor. Not reliable enough to use yet.</p>
+<p><b><a href="https://kushrishi.com/research/breathlens">BreathLens</a></b><br>Research software that estimates breathing rate from a fingertip pulse sensor.</p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/capsulecompass"><img src="assets/card-capsulecompass.jpg" alt="A drawing of a capsule camera: a white pill with a lens and small lights at one end." width="100%"></a>
-<p><b><a href="https://kushrishi.com/research/capsulecompass">CapsuleCompass</a></b><br>Estimates which part of the gut a swallowed camera photographed. It warns when unsure, but most warnings are false alarms.</p>
+<p><b><a href="https://kushrishi.com/research/capsulecompass">CapsuleCompass</a></b><br>Estimates which part of the gut each picture from a swallowed camera shows.</p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/prediction-diff"><img src="assets/card-prediction-diff.jpg" alt="An answer sheet seen at an angle. Most marks are black; a few are orange, where the updated model gave a different answer." width="100%"></a>
