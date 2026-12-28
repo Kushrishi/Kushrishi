@@ -26,10 +26,9 @@ I build AI and software for medical images and body signals, and test how to kno
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/Kushrishi/frameparity"><img src="assets/card-frameparity.jpg" alt="A drawing of a camera lens with an orange ring." width="100%"></a>
+<td colspan="2" align="center" valign="top">
+<a href="https://github.com/Kushrishi/frameparity"><img src="assets/card-frameparity.jpg" alt="A drawing of a camera lens with an orange ring." width="49%"></a>
 <p><b><a href="https://kushrishi.com/projects/frameparity">FrameParity</a></b><br>Speeding up camera code can quietly change what an AI model sees. FrameParity checks that it hasn’t.</p>
 </td>
-<td width="50%" valign="top"></td>
 </tr>
 </table>
