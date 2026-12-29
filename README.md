@@ -28,7 +28,7 @@ I build AI and software for medical images and vital signs, and test how to know
 <tr>
 <td colspan="2" align="center" valign="top">
 <a href="https://github.com/Kushrishi/frameparity"><img src="assets/card-frameparity.jpg" alt="A drawing of a camera lens with an orange ring." width="49%"></a>
-<p><b><a href="https://kushrishi.com/projects/frameparity">FrameParity</a></b><br>Checks whether faster image-resizing code changes an AI model’s answers.</p>
+<p><b><a href="https://kushrishi.com/research/frameparity">FrameParity</a></b><br>Checks whether faster image-resizing code changes an AI model’s answers.</p>
 </td>
 </tr>
 </table>
