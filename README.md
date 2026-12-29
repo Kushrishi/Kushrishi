@@ -1,6 +1,6 @@
 <a href="https://kushrishi.com/"><img src="assets/banner.jpg" alt="Kush Rishi: a slice of a real lung scan, a fingertip pulse sensor and a capsule camera, on grey." width="100%"></a>
 
-I build AI and software for medical images and vital signs, and test how to know when an answer is wrong. Independent research, separate from my job as a GNSS Analyst at Xona Space Systems.
+I build AI and software for medical images and vital signs, and test ways to tell when an answer may be wrong. Independent research, separate from my job as a GNSS Analyst at Xona Space Systems.
 
 [Website](https://kushrishi.com/) · [CV](https://kushrishi.com/cv) · [How I work](https://kushrishi.com/trust#how-i-work) &nbsp;&nbsp; <a href="https://www.linkedin.com/in/kushrishi/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin.svg" alt="LinkedIn" width="20" height="20" align="absmiddle"></picture></a> &nbsp; <a href="https://orcid.org/0009-0005-5799-1268"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/orcid-dark.svg"><img src="assets/orcid.svg" alt="ORCID" width="20" height="20" align="absmiddle"></picture></a>
 
