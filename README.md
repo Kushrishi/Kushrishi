@@ -8,7 +8,7 @@ I build AI and software for medical images and vital signs, and test ways to tel
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/truemargin"><img src="assets/card-truemargin.jpg" alt="A slice of a real lung scan, with one area in orange where nine alignments of the scan disagreed most." width="100%"></a>
-<p><b><a href="https://kushrishi.com/research/truemargin">TrueMargin</a></b><br>Helps show where software may have misaligned two scans.<br><sub>CT: Lung-DIR-QA case 24 (TCGA-LUSC), CC BY 3.0</sub></p>
+<p><b><a href="https://kushrishi.com/research/truemargin">TrueMargin</a></b><br>Shows where repeated alignments of two scans disagree.<br><sub>CT: Lung-DIR-QA case 24 (TCGA-LUSC), CC BY 3.0</sub></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/Kushrishi/breathlens"><img src="assets/card-breathlens.jpg" alt="A drawing of a fingertip pulse sensor: a white clip with a cable." width="100%"></a>
